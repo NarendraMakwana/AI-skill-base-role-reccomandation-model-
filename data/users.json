@@ -1,0 +1,58 @@
+{
+    "ABC": {
+        "password": "$2b$12$myywjmdJm.JSMfLnIzJwVOuXs3fIoFtFRAV7EgbjjlYPV9p/mz3jW",
+        "role": "Job Seeker"
+    },
+    "XYZ": {
+        "password": "$2b$12$XTvGpf1Kpp1dbOP0dQI3QOYl73CTpy5NaJwvVkAL1DPUWMSX7045W",
+        "role": "Employer"
+    },
+    "Jane": {
+        "password": "$2b$12$NRlp78Jgsag8VaRKn9zd0.FOK0MepJU0PN26Gqj4S0JLIyOXer1Ui",
+        "role": "Job Seeker"
+    },
+    "Mark": {
+        "password": "$2b$12$ES3d55k5iZovnsiRLe92texPqq.JtSC2M7jn/5QtLYUNQvomB9P/y",
+        "role": "Job Seeker"
+    },
+    "Lisa": {
+        "password": "$2b$12$137qTeWSPrTOxb1vgUHyhuqSA8CjXebki6oNqqWmOIxMfeh7jVbt2",
+        "role": "Job Seeker"
+    },
+    "Alex": {
+        "password": "$2b$12$mZiJFO7kG0f0eay3PJdHQuw94G2oYSn7qKdNN0zPRMzTxe0w3ViTS",
+        "role": "Job Seeker"
+    },
+    "DEF": {
+        "password": "$2b$12$t1JSisbodW0Oy9Hb2htkAOdj.lyIO2S4i8IrnDI37PLKTJLwLchmC",
+        "role": "Job Seeker"
+    },
+    "DataViz": {
+        "password": "$2b$12$fncwtRK2HTcD7qD09hodVeOBo1FHBZsBVvsYAHT6K4QK2PkZo1yi6",
+        "role": "Employer"
+    },
+    "NC": {
+        "password": "$2b$12$Q4npe..dLOt1VhT7S4BXQ.ZgCFWyMicsxXhahXq3XOhAgrRogKenm",
+        "role": "Job Seeker"
+    },
+    "Narendra": {
+        "password": "$2b$12$XNXQhAuv3WQL.qk0L5xY7uRF3KHqPlL8I1et5lbp/uWe47st.CFcG",
+        "role": "Employer"
+    },
+    "nikul": {
+        "password": "$2b$12$4TMcfF0YqLwxsc87xuINs..INoXuQ6ctjRYWwZLFXCfxzidkccCCO",
+        "role": "Job Seeker"
+    },
+    "bhargav": {
+        "password": "$2b$12$u5h6JgQkZ3jNeEiJjw7bJ.TeoAZwNlal6Mw3EYr6OfamN5PstLdCm",
+        "role": "Job Seeker"
+    },
+    "mnc": {
+        "password": "$2b$12$sgmI.oogVE5nM0afT02.MOn9y0YOU2MSerKnstb0v4yneT4AxfrYe",
+        "role": "Job Seeker"
+    },
+    "Narendramak": {
+        "password": "$2b$12$lVuF97K8QZ.5m1OkDwZ3pudfaiYopPzZvy4mSuvIx8XeDWPBg75/u",
+        "role": "Employer"
+    }
+}
